@@ -3,16 +3,6 @@
 Klasyczna gra Snake napisana w języku C z wykorzystaniem biblioteki graficznej Allegro 5. 
 Jest to mój pierwszy projekt akademicki (1. semestr studiów), stworzony w całości w jednym pliku źródłowym w celach edukacyjnych, aby zapoznać się z podstawami programowania strukturalnego oraz obsługą zewnętrznych bibliotek graficznych.
 
-## 📸 Zrzuty ekranu
-
-![Ekran startowy](screenshots/start.png)
-*Ekran startowy z instrukcją dla gracza*
-
-![Rozgrywka](screenshots/gra.png)
-*Klasyczna rozgrywka i zbieranie punktów*
-
-![Ekran końcowy](screenshots/koniec.png)
-*Ekran końcowy z podsumowaniem wyniku*
 
 ## 🎮 O grze
 Celem gry jest zjedzenie jak największej liczby owoców, co powoduje wydłużenie węża oraz zdobycie punktów. Gra kończy się w momencie uderzenia w ścianę lub we własne ciało.
@@ -38,3 +28,18 @@ Projekt został stworzony w środowisku Visual Studio. Do poprawnej kompilacji i
 * **P** - Pauza / Wznowienie gry
 * **K** - Wymuszenie zakończenia gry
 * **ESC** - Wyjście z programu (w menu startowym)
+
+
+## 📸 Zrzuty ekranu
+
+*Ekran startowy z instrukcją dla gracza*
+
+![Ekran startowy](screenshots/start.png)
+
+*Klasyczna rozgrywka i zbieranie punktów*
+
+![Rozgrywka](screenshots/gra.png)
+
+*Ekran końcowy z podsumowaniem wyniku*
+
+![Ekran końcowy](screenshots/koniec.png)
